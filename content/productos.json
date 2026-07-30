@@ -1,7 +1,8 @@
 {
-  "_instrucciones": "Cada objeto de 'productos' es una tarjeta de la web. Para AÑADIR un producto, copia un bloque y cámbialo. Para QUITARLO, bórralo o pon \"visible\": false. Para el PRECIO: pon un número (ej. 24.5) y aparecerá como '24,50 €'; déjalo en null y aparecerá 'Precio bajo consulta'. La imagen debe estar en src/assets/img/productos/ (si el archivo no existe se muestra una imagen provisional elegante, la web nunca se rompe).",
+  "_instrucciones": "Cada objeto de 'productos' es una tarjeta de la web. Para AÑADIR un producto, copia un bloque y cámbialo. Para QUITARLO, bórralo o pon \"visible\": false. Para el PRECIO: pon un número (ej. 24.5) y aparecerá como '24,50 €'; déjalo en null y aparecerá 'Precio bajo consulta'. La imagen debe estar en src/assets/img/productos/ (si el archivo no existe se muestra una imagen provisional elegante, la web nunca se rompe). Los productos de bollería y la Carrot Cake son reales, tomados del Instagram @reposteriamadremia; el resto son ejemplos de catálogo para completar y editar.",
 
   "categorias": [
+    { "id": "bolleria", "nombre": "Brioches y croissants", "descripcion": "Nuestra bollería artesanal de cada mañana." },
     { "id": "tartas", "nombre": "Tartas", "descripcion": "Nuestras tartas de siempre, listas para llevar o por encargo." },
     { "id": "personalizadas", "nombre": "Tartas personalizadas", "descripcion": "Diseñadas desde cero para tu celebración." },
     { "id": "pasteles", "nombre": "Pasteles", "descripcion": "Piezas individuales para el día a día." },
@@ -13,6 +14,45 @@
 
   "productos": [
     {
+      "id": "brioche-chocolate",
+      "nombre": "Brioche de chocolate",
+      "categoria": "bolleria",
+      "descripcion": "Brioche artesanal suave y esponjoso, relleno de crema de chocolate, bañado con cobertura y crujiente de frutos secos.",
+      "precio": null,
+      "unidad": "unidad",
+      "imagen": "productos/brioche-chocolate.jpg",
+      "destacado": true,
+      "visible": true,
+      "porEncargo": false,
+      "alergenos": ["Lácteos", "Huevo", "Gluten", "Frutos secos"]
+    },
+    {
+      "id": "brioche-vainilla",
+      "nombre": "Brioche de vainilla",
+      "categoria": "bolleria",
+      "descripcion": "Brioche esponjoso relleno de crema de vainilla, bañado con glaseado y terminado con frutos secos.",
+      "precio": null,
+      "unidad": "unidad",
+      "imagen": "productos/brioche-vainilla.jpg",
+      "destacado": true,
+      "visible": true,
+      "porEncargo": false,
+      "alergenos": ["Lácteos", "Huevo", "Gluten", "Frutos secos"]
+    },
+    {
+      "id": "croissant-chocolate-almendra",
+      "nombre": "Croissant relleno de chocolate y almendra",
+      "categoria": "bolleria",
+      "descripcion": "Hojaldre crujiente relleno de crema de chocolate y almendra.",
+      "precio": null,
+      "unidad": "unidad",
+      "imagen": "productos/croissant-chocolate-almendra.jpg",
+      "destacado": true,
+      "visible": true,
+      "porEncargo": false,
+      "alergenos": ["Lácteos", "Huevo", "Gluten", "Frutos secos"]
+    },
+    {
       "id": "tarta-de-queso",
       "nombre": "Tarta de queso al horno",
       "categoria": "tartas",
@@ -20,7 +60,7 @@
       "precio": null,
       "unidad": "",
       "imagen": "productos/tarta-de-queso.jpg",
-      "destacado": true,
+      "destacado": false,
       "visible": true,
       "porEncargo": false,
       "alergenos": ["Lácteos", "Huevo", "Gluten"]
@@ -39,14 +79,14 @@
       "alergenos": ["Lácteos", "Huevo", "Gluten"]
     },
     {
-      "id": "tarta-zanahoria",
-      "nombre": "Tarta de zanahoria",
+      "id": "carrot-cake",
+      "nombre": "Carrot Cake",
       "categoria": "tartas",
-      "descripcion": "Especiada, con nueces y frosting de queso crema.",
+      "descripcion": "Bizcocho de zanahoria especiado y jugoso, en capas con crema de queso y coronado con frutos secos.",
       "precio": null,
       "unidad": "",
-      "imagen": "productos/tarta-zanahoria.jpg",
-      "destacado": false,
+      "imagen": "productos/carrot-cake.jpg",
+      "destacado": true,
       "visible": true,
       "porEncargo": true,
       "alergenos": ["Lácteos", "Huevo", "Gluten", "Frutos secos"]

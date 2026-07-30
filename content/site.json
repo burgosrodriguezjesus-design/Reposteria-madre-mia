@@ -1,24 +1,24 @@
 {
-  "_instrucciones": "ESTE ES EL ÚNICO ARCHIVO QUE NECESITAS EDITAR PARA PONER LOS DATOS REALES DE LA TIENDA. Sustituye todo lo que aparece entre [CORCHETES]. Después ejecuta: npm run build",
+  "_instrucciones": "Datos reales tomados del Instagram @reposteriamadremia (nombre, eslogan, ubicación en el Mercado de Bailén y horario). Lo que sigue entre [CORCHETES] son los únicos datos que no aparecían en el perfil (teléfono, WhatsApp, email y datos fiscales): sustitúyelos y ejecuta 'npm run build'.",
 
   "negocio": {
-    "nombre": "[NOMBRE DE LA PASTELERÍA]",
-    "nombreCorto": "[NOMBRE]",
+    "nombre": "Repostería Madre Mía",
+    "nombreCorto": "Madre Mía",
     "iniciales": "MM",
-    "reclamo": "Repostería artesanal",
-    "eslogan": "Momentos especiales, hechos más dulces.",
-    "descripcionBreve": "Elaboramos tartas, dulces y productos personalizados de forma artesanal, cada día, en nuestro obrador. Encarga tu tarta y pásate a recogerla por la tienda.",
-    "ciudad": "[CIUDAD]",
-    "provincia": "[PROVINCIA]",
-    "codigoPostal": "[CP]",
+    "reclamo": "El detalle convertido en dulce",
+    "categoria": "Repostería artesanal",
+    "descripcionBreve": "Elaboramos brioches, croissants, tartas y dulces de forma artesanal, cada día, en nuestro obrador del Mercado de Bailén. Encarga tu tarta y pásate a recogerla por el puesto.",
+    "ciudad": "Málaga",
+    "provincia": "Málaga",
+    "codigoPostal": "29009",
     "pais": "España",
     "anioFundacion": "[AÑO]",
     "logo": "logo.svg"
   },
 
   "contacto": {
-    "direccion": "[DIRECCIÓN]",
-    "direccionCompleta": "[DIRECCIÓN COMPLETA], [CP] [CIUDAD]",
+    "direccion": "Mercado de Bailén, Plaza de Bailén 8",
+    "direccionCompleta": "Mercado de Bailén, Plaza de Bailén 8, 29009 Málaga",
     "telefono": "[TELÉFONO]",
     "telefonoLink": "+34000000000",
     "whatsapp": "[WHATSAPP]",
@@ -28,24 +28,21 @@
   },
 
   "horario": {
-    "resumen": "[HORARIO]",
+    "resumen": "Martes a sábado, 10:00 - 16:00",
     "detalle": [
-      { "dias": "Lunes", "horas": "[HORARIO]" },
-      { "dias": "Martes a viernes", "horas": "[HORARIO]" },
-      { "dias": "Sábado", "horas": "[HORARIO]" },
-      { "dias": "Domingo", "horas": "[HORARIO]" }
+      { "dias": "Lunes", "horas": "Cerrado" },
+      { "dias": "Martes a sábado", "horas": "10:00 - 16:00" },
+      { "dias": "Domingo", "horas": "Cerrado" }
     ],
-    "nota": "Recogida de encargos dentro del horario de tienda.",
+    "nota": "Recogida de encargos dentro del horario del puesto, en el Mercado de Bailén.",
     "_schemaOpeningHours": [
-      "Mo-Fr 09:00-14:00",
-      "Mo-Fr 17:00-20:00",
-      "Sa 09:00-14:00"
+      "Tu-Sa 10:00-16:00"
     ],
-    "_notaSchema": "_schemaOpeningHours se usa solo para los datos estructurados de Google. Formato: Mo,Tu,We,Th,Fr,Sa,Su + HH:MM-HH:MM. Ajústalo al horario real."
+    "_notaSchema": "_schemaOpeningHours se usa solo para los datos estructurados de Google. Formato: Mo,Tu,We,Th,Fr,Sa,Su + HH:MM-HH:MM. Ajústalo si cambia el horario."
   },
 
   "mapa": {
-    "consultaGoogleMaps": "[DIRECCIÓN COMPLETA], [CP] [CIUDAD]",
+    "consultaGoogleMaps": "Mercado de Bailén, Plaza de Bailén 8, 29009 Málaga",
     "urlPersonalizada": "",
     "_nota": "Por defecto el mapa y el botón 'Cómo llegar' se generan a partir de 'consultaGoogleMaps'. Si tienes la ficha de Google Business, pega su enlace en 'urlPersonalizada' y se usará para el botón 'Cómo llegar'.",
     "latitud": "",
@@ -75,15 +72,15 @@
 
   "seo": {
     "dominio": "https://www.[TU-DOMINIO].com",
-    "title": "[NOMBRE DE LA PASTELERÍA] | Pastelería y tartas personalizadas en [CIUDAD]",
-    "metaDescription": "Pastelería artesanal en [CIUDAD]. Tartas personalizadas para cumpleaños, bodas, bautizos y comuniones, pasteles, cupcakes y dulces hechos cada día. Encarga tu tarta o pásate por la tienda.",
+    "title": "Repostería Madre Mía | Pastelería y tartas personalizadas en Málaga",
+    "metaDescription": "Repostería artesanal en el Mercado de Bailén, Málaga. Brioches, croissants y tartas personalizadas para cumpleaños, bodas, bautizos y comuniones. Encarga tu tarta o pásate por el puesto.",
     "palabrasClave": [
-      "pastelería en [CIUDAD]",
-      "tartas personalizadas en [CIUDAD]",
-      "tartas de cumpleaños en [CIUDAD]",
-      "repostería artesanal en [CIUDAD]",
-      "tartas de boda en [CIUDAD]",
-      "obrador artesanal [CIUDAD]"
+      "pastelería en Málaga",
+      "tartas personalizadas en Málaga",
+      "tartas de cumpleaños en Málaga",
+      "repostería artesanal en Málaga",
+      "tartas de boda en Málaga",
+      "obrador artesanal Mercado de Bailén"
     ],
     "imagenCompartir": "og-imagen.jpg",
     "rangoPrecios": "€€"

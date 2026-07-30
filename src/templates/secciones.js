@@ -1,7 +1,7 @@
 'use strict';
 
 const { esc, formatPrice } = require('../lib/utils');
-const { icon } = require('../lib/icons');
+const { icon, logoBadge } = require('../lib/icons');
 const { urlWhatsapp, urlTelefono, urlMapa, urlMapaEmbed } = require('./layout');
 
 /* ------------------------------------------------------------------ *
@@ -13,7 +13,7 @@ function hero(c, img) {
   <div class="hero__fondo" aria-hidden="true"></div>
   <div class="contenedor hero__interior">
     <div class="hero__texto">
-      <p class="hero__sobretitulo">${icon('hoja', { size: 16 })} ${esc(site.negocio.reclamo)} en ${esc(site.negocio.ciudad)}</p>
+      <p class="hero__sobretitulo">${icon('hoja', { size: 16 })} ${esc(site.negocio.categoria)} en ${esc(site.negocio.ciudad)}</p>
       <h1 class="hero__titulo">Momentos especiales,<br><em>hechos más dulces.</em></h1>
       <p class="hero__subtitulo">${esc(site.negocio.descripcionBreve)}</p>
       <div class="hero__acciones">
@@ -55,6 +55,7 @@ function hero(c, img) {
         <span>${icon('corazon', { size: 18, relleno: true })}</span>
         <p><strong>Hecho a mano</strong>cada día en el obrador</p>
       </div>
+      <div class="hero__insignia" aria-hidden="true">${logoBadge({ size: 116 })}</div>
     </div>
   </div>
 </section>`;

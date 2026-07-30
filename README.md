@@ -9,31 +9,34 @@ de 30 segundos.
 
 ---
 
-## 1. Lo primero: poner los datos reales
+## 1. Lo primero: poner los datos que faltan
 
-Abre **`content/site.json`** y sustituye todo lo que aparece entre `[CORCHETES]`:
+Ya están cargados los datos **reales** que aparecen en el Instagram
+[@reposteriamadremia](https://www.instagram.com/reposteriamadremia): nombre
+(*Repostería Madre Mía*), eslogan (*El detalle convertido en dulce*),
+ubicación (Mercado de Bailén, Plaza de Bailén 8, Málaga) y horario (martes a
+sábado, 10:00–16:00). También se han incorporado como productos destacados
+los que se ven en sus publicaciones: los brioches de chocolate y vainilla, el
+croissant relleno de chocolate y almendra, y la Carrot Cake.
+
+Lo que Instagram **no muestra** y sigue en `content/site.json` como
+marcador de posición (`[CORCHETES]`) es:
 
 | Dato | Dónde | Ejemplo |
 | --- | --- | --- |
-| Nombre de la tienda | `negocio.nombre` | `Repostería Madre Mía` |
-| Iniciales del logo | `negocio.iniciales` | `MM` |
-| Ciudad | `negocio.ciudad` | `Sevilla` |
-| Dirección | `contacto.direccion` | `C/ Mayor, 12` |
-| Dirección completa | `contacto.direccionCompleta` | `C/ Mayor, 12, 41001 Sevilla` |
 | Teléfono visible | `contacto.telefono` | `955 12 34 56` |
 | Teléfono para llamar | `contacto.telefonoLink` | `+34955123456` |
 | WhatsApp visible | `contacto.whatsapp` | `600 12 34 56` |
 | WhatsApp para el enlace | `contacto.whatsappLink` | `34600123456` (sin `+` ni espacios) |
-| Email | `contacto.email` | `hola@tupasteleria.com` |
-| Horario resumido | `horario.resumen` | `L-V 9:00-14:00 y 17:00-20:00` |
-| Horario detallado | `horario.detalle` | una línea por franja |
-| Dominio | `seo.dominio` | `https://www.tupasteleria.com` |
+| Email | `contacto.email` | `hola@reposteriamadremia.com` |
+| Dominio | `seo.dominio` | `https://www.reposteriamadremia.com` |
 | Datos fiscales | `legal.*` | necesarios para el aviso legal |
+| Año de fundación | `negocio.anioFundacion` | opcional, para "Sobre nosotros" |
 
-> ⚠️ **Importante**: los datos de este repositorio son **marcadores de posición**.
-> No se ha inventado ningún nombre, dirección, teléfono, horario, precio ni
-> reseña. El único dato real es el enlace de Instagram, que se tomó del perfil
-> facilitado.
+> ⚠️ Los precios, las reseñas y el resto del catálogo (tartas de boda,
+> cumpleaños, cupcakes, galletas...) son **ejemplos de catálogo** para que
+> tengas la estructura lista: no se han encontrado en el Instagram, así que
+> edítalos, complétalos o bórralos con los productos y precios reales.
 
 Después de editar, ejecuta `npm run build` y la web se regenera con los datos nuevos.
 
@@ -42,8 +45,8 @@ Después de editar, ejecuta `npm run build` y la web se regenera con los datos n
 Al compilar, el propio script te avisa de lo que falta:
 
 ```
-⚠️  Datos pendientes de rellenar en content/site.json: ciudad, teléfono, ...
-📷  34 imágenes provisionales (añade las fotos reales en src/assets/img/)
+⚠️  Datos pendientes de rellenar en content/site.json: teléfono, whatsapp, ...
+📷  37 imágenes provisionales (añade las fotos reales en src/assets/img/)
 ```
 
 ---

@@ -180,10 +180,10 @@ function compilar() {
   /* ------------------------------------------------------------- assets */
   copiarDir(DIR_ASSETS, path.join(DIR_SALIDA, 'assets'));
 
-  // Favicon (cupcake sencillo en los colores de la marca).
+  // Favicon: mismo espíritu que el sello de la marca (anillo + varillas de batir).
   fs.writeFileSync(
     path.join(DIR_SALIDA, 'favicon.svg'),
-    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#FDF9F4"/><g fill="none" stroke="#C08552" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M16 48h32V33a8 8 0 0 0-8-8H24a8 8 0 0 0-8 8z"/><path d="M16 36c3 2.6 5 2.6 8 0s5-2.6 8 0 5 2.6 8 0 5-2.6 8 0"/><path d="M32 21v-4"/></g><circle cx="32" cy="14" r="3.4" fill="#E9B8B4"/></svg>`,
+    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="#FDF9F4" stroke="#C08552" stroke-width="2.5"/><g fill="none" stroke="#8C5A2B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M32 16v9"/><path d="M32 25c-6 5-6 13 0 18"/><path d="M32 25c0 6 0 12 0 18"/><path d="M32 25c6 5 6 13 0 18"/></g><circle cx="32" cy="49" r="2.2" fill="#E9B8B4"/></svg>`,
     'utf8'
   );
 
