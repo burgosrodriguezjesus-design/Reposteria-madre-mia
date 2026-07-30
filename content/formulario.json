@@ -1,0 +1,65 @@
+{
+  "_instrucciones": "Opciones desplegables del formulario de encargo. Añade o quita valores de las listas para adaptarlo a lo que realmente ofrecéis.",
+
+  "titulo": "Encarga tu tarta",
+  "entradilla": "Solicitud de presupuesto",
+  "texto": "Rellena este formulario con los detalles de tu tarta. Revisaremos la disponibilidad para tu fecha y te contactaremos para confirmar precio y detalles.",
+
+  "aviso": "Al enviar el formulario <strong>la tarta todavía no queda reservada</strong>. Es una solicitud de presupuesto: revisaremos la disponibilidad para tu fecha y te contactaremos para confirmar precio, tamaño y detalles.",
+
+  "mensajeExito": {
+    "titulo": "¡Solicitud enviada!",
+    "texto": "Gracias por escribirnos. <strong>Tu tarta aún no está reservada:</strong> vamos a revisar la disponibilidad para la fecha indicada y te contactaremos por teléfono o email para confirmar el precio, el tamaño y los detalles del diseño.",
+    "nota": "Si tu celebración es muy próxima, llámanos y lo vemos al momento."
+  },
+
+  "tiposCelebracion": [
+    "Cumpleaños",
+    "Boda",
+    "Bautizo",
+    "Comunión",
+    "Aniversario",
+    "Baby shower",
+    "Evento de empresa",
+    "Otra celebración"
+  ],
+
+  "tiposTarta": [
+    "Tarta clásica",
+    "Tarta personalizada",
+    "Tarta de varios pisos",
+    "Tarta infantil / temática",
+    "Tarta sin gluten",
+    "Tarta sin lactosa",
+    "No lo sé, necesito asesoramiento"
+  ],
+
+  "sabores": [
+    "Chocolate",
+    "Vainilla",
+    "Red velvet",
+    "Zanahoria",
+    "Limón",
+    "Queso",
+    "Otro / a consultar"
+  ],
+
+  "rellenos": [
+    "Nata",
+    "Crema pastelera",
+    "Chocolate",
+    "Queso crema",
+    "Dulce de leche",
+    "Frutas",
+    "Otro / a consultar"
+  ],
+
+  "presupuestos": [
+    "Prefiero que me lo digáis vosotros",
+    "Hasta 30 €",
+    "30 € - 50 €",
+    "50 € - 80 €",
+    "80 € - 120 €",
+    "Más de 120 €"
+  ]
+}

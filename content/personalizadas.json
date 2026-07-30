@@ -1,0 +1,25 @@
+{
+  "_instrucciones": "Sección 'Tartas personalizadas'. 'ocasiones' son las tarjetas con fotos de tipos de celebración. 'pasos' explica cómo funciona el encargo.",
+
+  "titulo": "Tartas personalizadas",
+  "entradilla": "Encargos especiales",
+  "texto": "Cuéntanos qué celebras y nos encargamos del resto. Cada tarta personalizada se diseña desde cero contigo: eliges el sabor, el relleno, el tamaño y la decoración, y puedes traernos una fotografía de referencia o la idea que tengas en mente. Trabajamos con materia prima de calidad y todo se elabora en nuestro obrador, sin prisas y sin producción en serie. Nos cuentas la celebración, te proponemos opciones y te confirmamos el presupuesto antes de empezar.",
+
+  "ocasiones": [
+    { "id": "cumpleanos", "nombre": "Cumpleaños", "descripcion": "Desde tartas sencillas hasta diseños con altura y decoración.", "imagen": "personalizadas/cumpleanos.jpg" },
+    { "id": "bodas", "nombre": "Bodas", "descripcion": "Tartas de varios pisos y detalles para los invitados.", "imagen": "personalizadas/boda.jpg" },
+    { "id": "bautizos", "nombre": "Bautizos", "descripcion": "Diseños suaves y elegantes para el gran día del peque.", "imagen": "personalizadas/bautizo.jpg" },
+    { "id": "comuniones", "nombre": "Comuniones", "descripcion": "Tartas de comunión y mesas dulces a juego.", "imagen": "personalizadas/comunion.jpg" },
+    { "id": "aniversarios", "nombre": "Aniversarios", "descripcion": "Para celebrar los años que suman.", "imagen": "personalizadas/aniversario.jpg" },
+    { "id": "infantiles", "nombre": "Tartas infantiles", "descripcion": "Personajes, colores y mucha ilusión.", "imagen": "personalizadas/infantil.jpg" },
+    { "id": "tematicas", "nombre": "Tartas temáticas", "descripcion": "Aficiones, películas, equipos o profesiones.", "imagen": "personalizadas/tematica.jpg" },
+    { "id": "otras", "nombre": "Otras celebraciones", "descripcion": "Baby showers, jubilaciones, empresas y sorpresas.", "imagen": "personalizadas/otras.jpg" }
+  ],
+
+  "pasos": [
+    { "numero": "01", "titulo": "Cuéntanos tu idea", "texto": "Rellena el formulario o escríbenos por WhatsApp con la fecha, el número de personas y la idea que tengas." },
+    { "numero": "02", "titulo": "Te proponemos y presupuestamos", "texto": "Revisamos la disponibilidad para esa fecha y te confirmamos sabores, tamaño, diseño y precio." },
+    { "numero": "03", "titulo": "La elaboramos con mimo", "texto": "Preparamos la tarta en el obrador con la mejor materia prima y los días necesarios." },
+    { "numero": "04", "titulo": "La recoges en la tienda", "texto": "Te avisamos cuando esté lista y la recoges en tienda el día acordado." }
+  ]
+}

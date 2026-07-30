@@ -1,0 +1,91 @@
+{
+  "_instrucciones": "ESTE ES EL ÚNICO ARCHIVO QUE NECESITAS EDITAR PARA PONER LOS DATOS REALES DE LA TIENDA. Sustituye todo lo que aparece entre [CORCHETES]. Después ejecuta: npm run build",
+
+  "negocio": {
+    "nombre": "[NOMBRE DE LA PASTELERÍA]",
+    "nombreCorto": "[NOMBRE]",
+    "iniciales": "MM",
+    "reclamo": "Repostería artesanal",
+    "eslogan": "Momentos especiales, hechos más dulces.",
+    "descripcionBreve": "Elaboramos tartas, dulces y productos personalizados de forma artesanal, cada día, en nuestro obrador. Encarga tu tarta y pásate a recogerla por la tienda.",
+    "ciudad": "[CIUDAD]",
+    "provincia": "[PROVINCIA]",
+    "codigoPostal": "[CP]",
+    "pais": "España",
+    "anioFundacion": "[AÑO]",
+    "logo": "logo.svg"
+  },
+
+  "contacto": {
+    "direccion": "[DIRECCIÓN]",
+    "direccionCompleta": "[DIRECCIÓN COMPLETA], [CP] [CIUDAD]",
+    "telefono": "[TELÉFONO]",
+    "telefonoLink": "+34000000000",
+    "whatsapp": "[WHATSAPP]",
+    "whatsappLink": "34000000000",
+    "whatsappMensaje": "¡Hola! Os escribo desde la web. Me gustaría hacer una consulta sobre una tarta.",
+    "email": "[EMAIL]"
+  },
+
+  "horario": {
+    "resumen": "[HORARIO]",
+    "detalle": [
+      { "dias": "Lunes", "horas": "[HORARIO]" },
+      { "dias": "Martes a viernes", "horas": "[HORARIO]" },
+      { "dias": "Sábado", "horas": "[HORARIO]" },
+      { "dias": "Domingo", "horas": "[HORARIO]" }
+    ],
+    "nota": "Recogida de encargos dentro del horario de tienda.",
+    "_schemaOpeningHours": [
+      "Mo-Fr 09:00-14:00",
+      "Mo-Fr 17:00-20:00",
+      "Sa 09:00-14:00"
+    ],
+    "_notaSchema": "_schemaOpeningHours se usa solo para los datos estructurados de Google. Formato: Mo,Tu,We,Th,Fr,Sa,Su + HH:MM-HH:MM. Ajústalo al horario real."
+  },
+
+  "mapa": {
+    "consultaGoogleMaps": "[DIRECCIÓN COMPLETA], [CP] [CIUDAD]",
+    "urlPersonalizada": "",
+    "_nota": "Por defecto el mapa y el botón 'Cómo llegar' se generan a partir de 'consultaGoogleMaps'. Si tienes la ficha de Google Business, pega su enlace en 'urlPersonalizada' y se usará para el botón 'Cómo llegar'.",
+    "latitud": "",
+    "longitud": ""
+  },
+
+  "redes": [
+    { "nombre": "Instagram", "url": "https://www.instagram.com/reposteriamadremia", "icono": "instagram" },
+    { "nombre": "Facebook", "url": "", "icono": "facebook" },
+    { "nombre": "TikTok", "url": "", "icono": "tiktok" }
+  ],
+
+  "formularioEncargo": {
+    "endpoint": "",
+    "_notaEndpoint": "Déjalo vacío y el formulario se enviará por WhatsApp/email desde el móvil del cliente (funciona sin servidor). Si pegas aquí una URL de Formspree, Web3Forms, Getform o tu propio backend, el formulario se enviará por POST y podrás recibir también la imagen de referencia.",
+    "metodoSinEndpoint": "whatsapp",
+    "_notaMetodo": "'whatsapp' o 'email'. Es el canal que se usa cuando no hay endpoint configurado."
+  },
+
+  "legal": {
+    "titular": "[NOMBRE Y APELLIDOS / RAZÓN SOCIAL]",
+    "nif": "[NIF / CIF]",
+    "domicilioFiscal": "[DOMICILIO FISCAL]",
+    "emailLegal": "[EMAIL]",
+    "actualizado": "[FECHA DE ACTUALIZACIÓN]"
+  },
+
+  "seo": {
+    "dominio": "https://www.[TU-DOMINIO].com",
+    "title": "[NOMBRE DE LA PASTELERÍA] | Pastelería y tartas personalizadas en [CIUDAD]",
+    "metaDescription": "Pastelería artesanal en [CIUDAD]. Tartas personalizadas para cumpleaños, bodas, bautizos y comuniones, pasteles, cupcakes y dulces hechos cada día. Encarga tu tarta o pásate por la tienda.",
+    "palabrasClave": [
+      "pastelería en [CIUDAD]",
+      "tartas personalizadas en [CIUDAD]",
+      "tartas de cumpleaños en [CIUDAD]",
+      "repostería artesanal en [CIUDAD]",
+      "tartas de boda en [CIUDAD]",
+      "obrador artesanal [CIUDAD]"
+    ],
+    "imagenCompartir": "og-imagen.jpg",
+    "rangoPrecios": "€€"
+  }
+}

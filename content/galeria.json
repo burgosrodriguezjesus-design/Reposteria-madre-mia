@@ -1,0 +1,19 @@
+{
+  "_instrucciones": "Galería de fotos. Añade tus imágenes reales en src/assets/img/galeria/ y añade aquí un bloque por foto. 'alt' es importante para accesibilidad y SEO: describe brevemente lo que se ve.",
+
+  "titulo": "Galería",
+  "entradilla": "Nuestro trabajo, foto a foto",
+  "texto": "Algunas de las tartas, dulces y encargos que salen de nuestro obrador.",
+
+  "imagenes": [
+    { "imagen": "galeria/tarta-01.jpg", "alt": "Tarta personalizada decorada a mano", "grupo": "Tartas" },
+    { "imagen": "galeria/tarta-02.jpg", "alt": "Tarta de cumpleaños con velas", "grupo": "Tartas" },
+    { "imagen": "galeria/pastel-01.jpg", "alt": "Pasteles individuales en el mostrador", "grupo": "Pasteles" },
+    { "imagen": "galeria/cupcakes-01.jpg", "alt": "Cupcakes decorados con buttercream", "grupo": "Cupcakes" },
+    { "imagen": "galeria/dulces-01.jpg", "alt": "Surtido de dulces artesanales", "grupo": "Dulces" },
+    { "imagen": "galeria/personalizada-01.jpg", "alt": "Tarta temática personalizada por encargo", "grupo": "Personalizadas" },
+    { "imagen": "galeria/personalizada-02.jpg", "alt": "Tarta de boda de varios pisos", "grupo": "Personalizadas" },
+    { "imagen": "galeria/tienda-01.jpg", "alt": "Interior de la tienda", "grupo": "La tienda" },
+    { "imagen": "galeria/tienda-02.jpg", "alt": "Mostrador con la selección del día", "grupo": "La tienda" }
+  ]
+}

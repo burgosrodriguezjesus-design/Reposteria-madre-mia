@@ -1,0 +1,15 @@
+{
+  "name": "web-pasteleria",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Web de pastelería artesanal: catálogo, tartas personalizadas, encargos y contacto.",
+  "scripts": {
+    "build": "node build.js",
+    "dev": "node scripts/servidor.js",
+    "start": "node scripts/servidor.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED"
+}

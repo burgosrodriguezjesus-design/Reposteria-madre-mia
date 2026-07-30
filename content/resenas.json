@@ -1,0 +1,36 @@
+{
+  "_instrucciones": "IMPORTANTE: estas reseñas son EJEMPLOS DE MAQUETA, no son opiniones reales. Sustitúyelas por reseñas reales de tus clientes (por ejemplo, copiando las de Google) o pon \"visible\": false en cada una para ocultar la sección hasta que las tengas. Publicar reseñas inventadas puede ser considerado publicidad engañosa.",
+
+  "titulo": "Lo que dicen nuestros clientes",
+  "entradilla": "Reseñas",
+  "textoBajoTitulo": "Gracias por confiar en nosotros para vuestras celebraciones.",
+  "enlaceMasResenas": "",
+  "_notaEnlace": "Pega aquí el enlace a tus reseñas de Google si quieres mostrar el botón 'Ver todas las reseñas'.",
+
+  "resenas": [
+    {
+      "nombre": "[NOMBRE DEL CLIENTE]",
+      "estrellas": 5,
+      "texto": "[TEXTO DE LA RESEÑA REAL. Sustituye este contenido por una opinión real de un cliente.]",
+      "fecha": "[FECHA]",
+      "ocasion": "[Ej.: Tarta de cumpleaños]",
+      "visible": true
+    },
+    {
+      "nombre": "[NOMBRE DEL CLIENTE]",
+      "estrellas": 5,
+      "texto": "[TEXTO DE LA RESEÑA REAL. Sustituye este contenido por una opinión real de un cliente.]",
+      "fecha": "[FECHA]",
+      "ocasion": "[Ej.: Tarta personalizada]",
+      "visible": true
+    },
+    {
+      "nombre": "[NOMBRE DEL CLIENTE]",
+      "estrellas": 5,
+      "texto": "[TEXTO DE LA RESEÑA REAL. Sustituye este contenido por una opinión real de un cliente.]",
+      "fecha": "[FECHA]",
+      "ocasion": "[Ej.: Mesa dulce para evento]",
+      "visible": true
+    }
+  ]
+}

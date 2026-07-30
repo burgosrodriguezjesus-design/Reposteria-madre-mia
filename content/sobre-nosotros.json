@@ -1,0 +1,28 @@
+{
+  "_instrucciones": "Textos de la sección 'Sobre nosotros'. Todo lo que está entre [CORCHETES] son huecos que debes rellenar con la información real de la tienda. Si algún dato no lo quieres mostrar, borra el bloque entero.",
+
+  "titulo": "Una pastelería de barrio, hecha a mano",
+  "entradilla": "Sobre nosotros",
+
+  "parrafos": [
+    "[HISTORIA DE LA PASTELERÍA: cuenta aquí cómo empezó todo, quién está detrás del obrador y por qué abristeis la tienda. Dos o tres frases cercanas son suficientes.]",
+    "[FILOSOFÍA: explica cómo trabajáis, qué materia prima usáis, qué se elabora cada día y qué es lo que os diferencia. Habla de cercanía y de trabajo artesanal.]"
+  ],
+
+  "datos": [
+    { "valor": "[AÑOS]", "etiqueta": "años de experiencia" },
+    { "valor": "100%", "etiqueta": "elaboración artesanal" },
+    { "valor": "[Nº]", "etiqueta": "tartas personalizadas al mes" }
+  ],
+
+  "valores": [
+    { "titulo": "Obrador propio", "texto": "Elaboramos en nuestra tienda, cada día, sin producción industrial." },
+    { "titulo": "Materia prima de calidad", "texto": "Mantequilla, chocolate y fruta de temporada seleccionados." },
+    { "titulo": "Trato cercano", "texto": "Te atendemos personalmente y te asesoramos con tu encargo." },
+    { "titulo": "Hecho con mimo", "texto": "Cada tarta se cuida como si fuese para nuestra propia familia." }
+  ],
+
+  "imagenPrincipal": "tienda/obrador.jpg",
+  "imagenSecundaria": "tienda/equipo.jpg",
+  "pieImagen": "[Fotografía del establecimiento o del equipo]"
+}

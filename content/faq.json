@@ -1,0 +1,41 @@
+{
+  "_instrucciones": "Preguntas frecuentes. Edita libremente las respuestas: se muestran en la web y además se envían a Google como datos estructurados (FAQ), lo que ayuda al posicionamiento. Revisa que las respuestas coincidan con vuestro funcionamiento real (plazos, tamaños, etc.).",
+
+  "titulo": "Preguntas frecuentes",
+  "entradilla": "Resolvemos tus dudas",
+
+  "preguntas": [
+    {
+      "pregunta": "¿Con cuánto tiempo debo encargar una tarta?",
+      "respuesta": "Recomendamos avisar con al menos [DÍAS] días de antelación. Para tartas personalizadas, de boda o para eventos grandes, cuanto antes mejor, ya que reservamos la fecha por orden de solicitud."
+    },
+    {
+      "pregunta": "¿Hacéis tartas personalizadas?",
+      "respuesta": "Sí. Es una de nuestras especialidades. Diseñamos la tarta contigo: sabor, relleno, tamaño, colores y decoración. Puedes solicitar presupuesto desde el formulario de esta web o escribirnos por WhatsApp."
+    },
+    {
+      "pregunta": "¿Puedo llevar una fotografía como referencia?",
+      "respuesta": "Por supuesto. Nos ayuda muchísimo. Puedes adjuntarla en el formulario de encargo o enviárnosla por WhatsApp. A partir de ahí te decimos qué es posible y te proponemos nuestra versión."
+    },
+    {
+      "pregunta": "¿Cuántas personas puede servir una tarta?",
+      "respuesta": "Depende del tamaño y del tipo de tarta. Indícanos en el formulario para cuántas personas la necesitas y te recomendamos el tamaño adecuado."
+    },
+    {
+      "pregunta": "¿Puedo elegir el sabor y el relleno?",
+      "respuesta": "Sí. Trabajamos con varios bizcochos y rellenos. Cuéntanos qué te gusta y te proponemos las combinaciones disponibles. Si tienes alguna alergia o intolerancia, indícanoslo al hacer el encargo."
+    },
+    {
+      "pregunta": "¿Puedo recoger el pedido en tienda?",
+      "respuesta": "Sí. Todos los encargos se recogen en nuestra tienda, en [DIRECCIÓN], dentro del horario de apertura. Te avisamos cuando esté listo."
+    },
+    {
+      "pregunta": "¿Hacéis pedidos para eventos?",
+      "respuesta": "Sí: bodas, comuniones, bautizos, cumpleaños, celebraciones de empresa y mesas dulces. Escríbenos con la fecha y el número de invitados y preparamos una propuesta."
+    },
+    {
+      "pregunta": "¿Cómo puedo solicitar un presupuesto?",
+      "respuesta": "Rellena el formulario de encargo de esta web con los detalles de tu tarta y te contestaremos con la disponibilidad y el precio. También puedes llamarnos al [TELÉFONO] o escribirnos por WhatsApp."
+    }
+  ]
+}
