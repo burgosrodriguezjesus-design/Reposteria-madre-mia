@@ -40,31 +40,4 @@ function icon(nombre, opts = {}) {
   return `<svg${cls} width="${size}" height="${size}" viewBox="0 0 24 24" fill="${relleno}" stroke="${stroke}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${d}</svg>`;
 }
 
-/**
- * Sello circular inspirado en el logotipo real de la tienda: texto arqueado
- * "REPOSTERÍA", varillas de batir y el nombre "MADRE MÍA". Se usa como
- * insignia decorativa (p. ej. superpuesta a la foto del hero).
- */
-function logoBadge({ size = 108, className = '' } = {}) {
-  const cls = className ? ` class="${className}"` : '';
-  return `<svg${cls} width="${size}" height="${size}" viewBox="0 0 220 220" role="img" aria-hidden="true" focusable="false">
-  <circle cx="110" cy="110" r="100" fill="#fdf9f4" stroke="currentColor" stroke-width="2"/>
-  <circle cx="110" cy="110" r="92" fill="none" stroke="currentColor" stroke-width="0.75" opacity=".55"/>
-  <path id="arcoInsigniaMM" d="M 42.4,71 A 78,78 0 0 1 177.6,71" fill="none"/>
-  <text font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="2.5" fill="currentColor">
-    <textPath href="#arcoInsigniaMM" startOffset="50%" text-anchor="middle">&#183; REPOSTER&#205;A &#183;</textPath>
-  </text>
-  <g fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M110,62 L110,90"/>
-    <path d="M110,90 C92,105 92,127 110,142"/>
-    <path d="M110,90 C110,109 110,123 110,142"/>
-    <path d="M110,90 C128,105 128,127 110,142"/>
-  </g>
-  <text x="110" y="172" font-family="Fraunces, Georgia, serif" font-size="23" font-weight="700" letter-spacing=".5" fill="currentColor" text-anchor="middle">MADRE M&#205;A</text>
-  <line x1="56" y1="187" x2="93" y2="187" stroke="currentColor" stroke-width="1.4"/>
-  <text x="110" y="193" font-size="15" fill="currentColor" text-anchor="middle">&#9825;</text>
-  <line x1="127" y1="187" x2="164" y2="187" stroke="currentColor" stroke-width="1.4"/>
-</svg>`;
-}
-
-module.exports = { icon, PATHS, logoBadge };
+module.exports = { icon, PATHS };

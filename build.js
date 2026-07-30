@@ -180,12 +180,8 @@ function compilar() {
   /* ------------------------------------------------------------- assets */
   copiarDir(DIR_ASSETS, path.join(DIR_SALIDA, 'assets'));
 
-  // Favicon: mismo espíritu que el sello de la marca (anillo + varillas de batir).
-  fs.writeFileSync(
-    path.join(DIR_SALIDA, 'favicon.svg'),
-    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="#FDF9F4" stroke="#C08552" stroke-width="2.5"/><g fill="none" stroke="#8C5A2B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M32 16v9"/><path d="M32 25c-6 5-6 13 0 18"/><path d="M32 25c0 6 0 12 0 18"/><path d="M32 25c6 5 6 13 0 18"/></g><circle cx="32" cy="49" r="2.2" fill="#E9B8B4"/></svg>`,
-    'utf8'
-  );
+  // Favicon: el logo real de la tienda (recortado del sello de Instagram/tienda).
+  fs.copyFileSync(path.join(DIR_ASSETS, 'img', 'marca', 'favicon.png'), path.join(DIR_SALIDA, 'favicon.png'));
 
   // Manifiesto (para "añadir a pantalla de inicio" en móvil).
   fs.writeFileSync(
@@ -199,7 +195,7 @@ function compilar() {
         display: 'standalone',
         background_color: '#FDF9F4',
         theme_color: '#FDF9F4',
-        icons: [{ src: '/favicon.svg', sizes: 'any', type: 'image/svg+xml', purpose: 'any' }]
+        icons: [{ src: '/favicon.png', sizes: '180x180', type: 'image/png', purpose: 'any' }]
       },
       null,
       2

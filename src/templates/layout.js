@@ -35,7 +35,7 @@ function urlMapaEmbed(site) {
 function logo(site, { className = '', enlace = '/' } = {}) {
   const etiqueta = `${esc(site.negocio.nombre)} — Inicio`;
   return `<a class="logo ${className}" href="${enlace}" aria-label="${etiqueta}">
-      <span class="logo__marca" aria-hidden="true">${esc(site.negocio.iniciales || '·')}</span>
+      <img class="logo__marca" src="/assets/img/marca/logo.webp" alt="" width="88" height="88">
       <span class="logo__texto">
         <span class="logo__nombre">${esc(site.negocio.nombre)}</span>
         <span class="logo__reclamo">${esc(site.negocio.reclamo)}</span>
@@ -248,8 +248,8 @@ function layout({ site, titulo, descripcion, ruta = '/', contenido, schemas = []
   <meta name="twitter:description" content="${esc(descripcion)}">
   <meta name="twitter:image" content="${esc(ogImagen)}">
 
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="/favicon.svg">
+  <link rel="icon" href="/favicon.png" type="image/png" sizes="180x180">
+  <link rel="apple-touch-icon" href="/favicon.png">
   <link rel="manifest" href="/site.webmanifest">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">

@@ -1,7 +1,7 @@
 'use strict';
 
 const { esc, formatPrice } = require('../lib/utils');
-const { icon, logoBadge } = require('../lib/icons');
+const { icon } = require('../lib/icons');
 const { urlWhatsapp, urlTelefono, urlMapa, urlMapaEmbed } = require('./layout');
 
 /* ------------------------------------------------------------------ *
@@ -55,7 +55,9 @@ function hero(c, img) {
         <span>${icon('corazon', { size: 18, relleno: true })}</span>
         <p><strong>Hecho a mano</strong>cada día en el obrador</p>
       </div>
-      <div class="hero__insignia" aria-hidden="true">${logoBadge({ size: 116 })}</div>
+      <div class="hero__insignia" aria-hidden="true">
+        <img src="/assets/img/marca/logo.webp" alt="" width="130" height="130">
+      </div>
     </div>
   </div>
 </section>`;
